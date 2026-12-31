@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fishing Game | Ran Ren</title>
+<meta name="description" content="An Arduino fishing game with a distance sensor, two servos, and an LCD.">
+<meta property="og:title" content="Fishing Game | Ran Ren">
+<meta property="og:description" content="An Arduino fishing game with a distance sensor, two servos, and an LCD.">
+<meta property="og:image" content="https://ranreniris.com/assets/horse-hero.jpg">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23ffffff'/%3E%3Ctext x='32' y='48' font-family='Arial Narrow,Arial' font-size='44' text-anchor='middle' fill='%232433E6'%3Er%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400&family=Space+Mono:wght@400;700&family=Mrs+Saint+Delafield&display=swap">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body id="top">
+<header class="top"><a class="me" href="../">ran ren</a><nav aria-label="Main"><a href="../#work">work</a><a href="../#about">about</a><a href="../#contact">contact</a></nav></header>
+<main class="case">
+<h1>fishing game</h1>
+<div class="lede"><p class="big">An Arduino game that senses the player, moves two servos, and answers on a screen.</p>
+<dl><div><dt>When</dt><dd>March to June 2026</dd></div><div><dt>My part</dt><dd>Design, build, and code</dd></div><div><dt>Built with</dt><dd>Arduino, VL53L0X distance sensor, two servos, LCD</dd></div></dl></div>
+<figure class="full plain"><svg class="dia" viewBox="0 0 720 560" role="img" aria-label="System diagram: a distance sensor feeds the Arduino, which drives two servos, an LCD display and sound. The servos have their own 5 volt supply.">
+<g fill="none" stroke="#0d0d0d" stroke-width="2"><rect x="10" y="190" width="176" height="110"/><rect x="272" y="150" width="176" height="190" stroke-width="3"/><rect x="534" y="20" width="176" height="96"/><rect x="534" y="197" width="176" height="96"/><rect x="534" y="374" width="176" height="96"/>
+<path d="M186 245H268M256 237l12 8-12 8M448 190H490V68H530M518 60l12 8-12 8M448 245H530M518 237l12 8-12 8M448 300H490V422H530M518 414l12 8-12 8"/></g>
+<g class="hand" fill="none" stroke="#2433E6" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M272 452c60-6 118-5 176 0 4 28 3 56-1 84-58 5-116 5-174 0-5-28-5-56-1-84z"/><path d="M452 494c60 14 120 10 168-14M606 474l16 4-6 16"/></g>
+<g font-family="Oswald,Arial Narrow,sans-serif" font-size="33" font-weight="300" text-anchor="middle" fill="#0d0d0d"><text x="98" y="240">distance</text><text x="98" y="278">sensor</text><text x="360" y="256">arduino</text><text x="622" y="80">lcd display</text><text x="622" y="257">sound</text><text x="622" y="434">two servos</text><text x="360" y="506" fill="#2433E6">own 5v supply</text></g></svg><figcaption>How the parts connect</figcaption></figure>
+<section class="chap"><h2>it kept resetting</h2><div><p>The servos drew more current than the board could give them. Every hard move pulled the voltage down and restarted the whole game.</p><p>I gave the servos their own 5 V supply. The resets stopped and the motion became steady. I also found and cleared pin conflicts between the parts.</p></div></section>
+<section class="chap"><h2>making it feel fair</h2><div><p>A distance sensor is never perfectly still, so I tuned the range that counts as a catch until the game reacted the same way every time.</p><p>Then I went back over the reset, the detection logic, and the sound, a few versions each.</p></div></section>
+<a class="next" href="../rocking-horse/"><span>next project</span><strong>rocking horse</strong><p>Take the 3D model apart.</p></a>
+</main>
+<footer class="foot"><span>© 2026 Ran (Iris) Ren</span><a href="#top">back to top</a></footer>
+</body>
+</html>
