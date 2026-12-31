@@ -27,7 +27,7 @@ main { position:relative; z-index:1; pointer-events:none; }
 .step:last-child { min-height:100vh; min-height:100svh; }
 .txt { width:min(34vw,440px); }
 h1, h2 { font-family:Oswald,"Arial Narrow",sans-serif; font-weight:300; text-transform:lowercase; letter-spacing:-.02em; margin:0 0 18px; line-height:.98; text-wrap:balance; }
-h1 { font-size:clamp(64px,9vw,148px); } h2 { font-size:clamp(46px,5.4vw,88px); }
+h1 { font-size:clamp(64px,9vw,148px); margin-bottom:.24em; } h2 { font-size:clamp(46px,5.4vw,88px); }
 p { margin:0; max-width:38ch; }
 .script { font:400 44px/1 "Mrs Saint Delafield",cursive; color:var(--blue); display:block; margin-bottom:6px; }
 .fig { display:block; margin-top:18px; font-size:13px; color:var(--blue); }
@@ -46,7 +46,7 @@ body.free #stage canvas { cursor:grab; touch-action:none; } body.free #stage can
   .step { align-items:flex-end; padding-bottom:calc(5svh + env(safe-area-inset-bottom,0px)); }
   .step:not(:first-child):not(:last-child) { align-items:center; padding-bottom:0; }
   .step:not(:first-child):not(:last-child) .txt { transform:translateY(29svh); }
-  .txt { width:100%; } h1 { font-size:21vw; margin-bottom:12px; } h2 { font-size:15vw; margin-bottom:10px; }
+  .txt { width:100%; } h1 { font-size:21vw; margin-bottom:.24em; } h2 { font-size:15vw; margin-bottom:10px; }
   .script { font-size:36px; } .fig { margin-top:8px; } .go { margin-top:16px; width:100%; }
   #bar { gap:6px; } #bar button { padding:0 11px; font-size:13px; }
 }
