@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>NHA Bakery Machinery</title>
 <meta name="description" content="Depositors, cutters, mixers and complete lines for cookie, cake and bread producers.">
+<meta name="theme-color" content="#0c0d0e">
 <meta name="robots" content="noindex">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23fcd24c'/%3E%3Cpath d='M16 14h9l14 22V14h9v36h-9L25 28v22h-9z' fill='%23373934'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
@@ -12,7 +13,7 @@
 <body id="top">
 <header id="pill">
   <div class="bar"><a class="logo" href="#top">NHA<span lang="zh-Hans">恩浩</span></a>
-    <nav class="links" aria-label="Main"><button id="prodBtn" aria-expanded="false" aria-controls="drop">Products</button><a href="#inside">Inside a machine</a><a href="#line">Custom lines</a><a href="#service">Service</a><a href="#about">About</a></nav>
+    <nav class="links" aria-label="Main"><button id="prodBtn" aria-expanded="false" aria-controls="drop">Products</button><a href="#inside">Inside a machine</a><a href="#shapes">Cookie shapes</a><a href="#line">Custom lines</a><a href="#service">Service</a><a href="#about">About</a></nav>
     <button id="lang" type="button">中文</button><button class="btn" data-quote>Get a quote<i id="qn"></i></button><button id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button></div>
   <div id="drop"></div>
 </header>
@@ -23,7 +24,7 @@
     <section class="step hero"><div class="txt"><h1>Bakery machinery</h1><p>Depositors, cutters, mixers and complete lines for cookie, cake and bread producers.</p><div class="row"><button class="btn big" data-quote>Get a quote</button><a class="more" href="#products">See all 33 machines</a></div></div></section>
     <section class="step burst"><i class="mark" id="inside"></i><div class="txt"><h2>Taken apart</h2><p>This is the NH-101 cookie depositor. Dough goes in at the top and leaves on the belt.</p><small>Illustrative model. Inner parts are simplified.</small></div></section>
     <section class="step"><div class="txt"><h2>Dough in</h2><p>The hopper feeds two grooved rollers. They pull the dough down evenly across the full width.</p></div></section>
-    <section class="step"><div class="txt"><h2>Cookies out</h2><p>The nozzles press out a row, the belt moves one step, and the next row lands behind it.</p></div></section>
+    <section class="step pick" id="shapes"><div class="hold"><div class="txt"><h2>Pick a shape</h2><p>Choose a nozzle. It slides into the machine, and the next row comes out in that shape.</p><div id="dies" role="group" aria-label="Nozzle"></div><button class="more" id="addShape" type="button">Add this shape to my quote</button><small>Example shapes. Ask us about custom nozzles.</small></div></div></section>
     <section class="step"><div class="txt"><h2>One screen</h2><p>The operator starts, stops and adjusts the run from a touch screen beside the belt.</p></div></section>
     <section class="step try"><div id="pad" tabindex="0" role="application" aria-label="Turn the machine with the left and right arrow keys"></div><div class="txt"><h2>Your turn</h2><p>Drag the machine to turn it. Use the slider to pull it apart.</p><label for="apart">Pull apart</label><input id="apart" type="range" min="0" max="100" value="0"></div></section>
   </div>
