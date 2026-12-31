@@ -6,11 +6,11 @@
 <title>Rocking Horse | Iris Ren</title>
 <meta name="description" content="A motorised rocking horse, modelled in SolidWorks. Turn it, zoom in, take it apart.">
 <meta property="og:image" content="https://ranreniris.com/assets/horse-hero.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23ffffff'/%3E%3Ctext x='32' y='48' font-family='Arial Narrow,Arial' font-size='44' text-anchor='middle' fill='%232433E6'%3Er%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23ffffff'/%3E%3Ctext x='32' y='48' font-family='Arial Narrow,Arial' font-size='44' text-anchor='middle' fill='%232433E6'%3Ei%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400&family=Space+Mono:wght@400;700&family=Mrs+Saint+Delafield&display=swap">
-<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/site.css?v=3">
 <style>
 :root { --ink:#0d0d0d; --blue:#2433E6; --paper:#fff; --side:clamp(20px,3.2vw,48px); color-scheme:light; }
 * { box-sizing:border-box; }
@@ -53,7 +53,7 @@ body.free #stage canvas { cursor:grab; touch-action:none; } body.free #stage can
 </style>
 </head>
 <body id="top" class="scrolly">
-<header class="top"><a class="me" href="../">iris ren</a><nav aria-label="Main"><a href="../#work">work</a><a href="../#about">about</a><a href="../#contact">contact</a></nav></header>
+<header class="top"><a class="me" href="../">Iris Ren</a><nav aria-label="Main"><a href="../#about">about</a><a href="../#projects">projects</a><a href="../#contact">contact</a></nav></header>
 <div id="stage"></div><div id="msg">loading model</div>
 <div id="veil"></div>
 <main>
@@ -79,8 +79,8 @@ body.free #stage canvas { cursor:grab; touch-action:none; } body.free #stage can
 <script type="module">
 import * as THREE from "three";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
-import { buildHorse, V, BLUE } from "../assets/horse.js";
-const $ = s => document.querySelector(s);
+import { buildHorse, V } from "../assets/horse.js?v=3";
+const GREY = new THREE.Color(0xDDDFE4), $ = s => document.querySelector(s);
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const stage = $("#stage"), renderer = new THREE.WebGLRenderer({ antialias: true });
 renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.setClearColor(0xffffff);
@@ -88,7 +88,7 @@ renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadow
 stage.appendChild(renderer.domElement);
 const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(28, 1, 5, 4000);
 const { parts, mechanism } = await buildHorse(scene);
-/* ---------- camera shots: target, size of what must fit, angle, lift, blue part, exploded ---------- */
+/* ---------- camera shots: target, size of what must fit, angle, lift, part that keeps its colour, exploded ---------- */
 const shots = [
   { t: V(0, 68, 0), r: 132, az: 38, el: 22 },
   { t: V(58, 45, -36), r: 25, az: 16, el: 10, hot: "disk", ghost: 1 },
@@ -129,7 +129,7 @@ function frame(ms) {
   if (free) { now.ex = mix(now.ex, apart ? 1 : 0, reduce ? 1 : 1 - Math.exp(-dt * 6)); orbit.update(); hot = null; ghost = 0; } else place(dt);
   if (playing) turn += dt * 1.7 * (1 - Math.min(1, now.ex * 1.5));
   mechanism(turn, now.ex);
-  for (const n in parts) { const p = parts[n], d = p.userData; d.hot = mix(d.hot, n === hot ? 1 : 0, reduce ? 1 : 1 - Math.exp(-dt * 8)); p.material.color.copy(d.own).lerp(BLUE, d.hot);
+  for (const n in parts) { const p = parts[n], d = p.userData; d.hot = mix(d.hot, hot && n !== hot ? 1 : 0, reduce ? 1 : 1 - Math.exp(-dt * 8)); p.material.color.copy(d.own).lerp(GREY, d.hot);
     d.see = mix(d.see, ghost && (n === "body" || n === "rockers") ? .16 : 1, reduce ? 1 : 1 - Math.exp(-dt * 8)); const solid = d.see > .985;
     if (p.material.transparent === solid) { p.material.transparent = !solid; p.material.depthWrite = solid; p.material.needsUpdate = true; p.castShadow = solid; }
     p.material.opacity = solid ? 1 : d.see; p.children[0].material.opacity = solid ? 1 : Math.max(.3, d.see); }

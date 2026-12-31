@@ -9,37 +9,26 @@
 <meta property="og:description" content="Iris (Ran) Ren, mechanical engineering student at Rose-Hulman. Mechanisms, CAD, and working prototypes.">
 <meta property="og:image" content="https://ranreniris.com/assets/horse-hero.jpg">
 <meta name="theme-color" content="#ffffff">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23ffffff'/%3E%3Ctext x='32' y='48' font-family='Arial Narrow,Arial' font-size='44' text-anchor='middle' fill='%232433E6'%3Er%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23ffffff'/%3E%3Ctext x='32' y='48' font-family='Arial Narrow,Arial' font-size='44' text-anchor='middle' fill='%232433E6'%3Ei%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400&family=Space+Mono:wght@400;700&family=Mrs+Saint+Delafield&display=swap">
-<link rel="stylesheet" href="./assets/site.css">
+<link rel="stylesheet" href="./assets/site.css?v=3">
 <script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.170.0/examples/jsm/"}}</script>
 </head>
 <body id="top" class="home">
-<header class="top"><a class="me" href="./">iris ren</a><nav aria-label="Main"><a href="./#work">work</a><a href="./#about">about</a><a href="./#contact">contact</a></nav></header>
+<header class="top"><a class="me" href="./">Iris Ren</a><nav aria-label="Main"><a href="./#about">about</a><a href="./#projects">projects</a><a href="./#contact">contact</a></nav></header>
 <main>
 <section class="hero">
-  <h1>iris ren</h1>
-  <a class="toy" id="toy" href="rocking-horse/" aria-label="Rocking horse project, 3D model"><img src="assets/horse-hero.jpg" alt="" width="1200" height="1000" id="still"></a>
+  <h1>Iris Ren</h1>
+  <div class="stack" id="stack">
+    <a id="pick" tabindex="-1" aria-hidden="true"></a>
+    <a class="tag" href="rocking-horse/"><b>rocking horse</b></a>
+    <a class="tag" href="spaghetti-bridge/"><b>spaghetti bridge</b></a>
+    <a class="tag" href="fishing-game/"><b>fishing game</b></a>
+  </div>
   <div class="intro"><p>I'm a mechanical engineering student at Rose-Hulman. I design mechanisms in SolidWorks, then print, build, and test them.</p>
   <p class="want">Looking for a Summer 2027 internship in mechanical design or prototyping.</p></div>
-</section>
-<section class="work" id="work">
-  <h2>work <svg class="mark" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M4 18C70 8 180 6 296 12M22 26C100 18 190 18 262 21"/></svg></h2>
-  <a class="job one" href="rocking-horse/"><div class="pic"><img src="assets/horse-crank.jpg" alt="The crank disk, link, and motor of the rocking horse, with the disk in blue" loading="lazy" width="1600" height="1100"></div>
-    <div class="say"><h3>rocking horse</h3><p>One motor, one disk, one link. Take the 3D model apart and see how it rocks.</p><span class="go">see it move in 3D</span></div></a>
-  <a class="job two" href="spaghetti-bridge/"><div class="pic bw"><img src="assets/bridge-final.jpg" alt="Spaghetti arch bridge on a scale that reads 241.76 grams" loading="lazy" width="1600" height="1200"></div>
-    <div class="say"><h3>spaghetti bridge</h3><p>242 g of pasta and epoxy that held 11 kg and took second place.</p><span class="go">see how it failed first</span></div></a>
-  <a class="job three" href="fishing-game/"><div class="pic plain"><svg class="dia" viewBox="0 0 720 560" role="img" aria-label="System diagram: a distance sensor feeds the Arduino, which drives two servos, an LCD display and sound. The servos have their own 5 volt supply.">
-<g fill="none" stroke="#0d0d0d" stroke-width="2"><rect x="10" y="190" width="176" height="110"/><rect x="272" y="150" width="176" height="190" stroke-width="3"/><rect x="534" y="20" width="176" height="96"/><rect x="534" y="197" width="176" height="96"/><rect x="534" y="374" width="176" height="96"/>
-<path d="M186 245H268M256 237l12 8-12 8M448 190H490V68H530M518 60l12 8-12 8M448 245H530M518 237l12 8-12 8M448 300H490V422H530M518 414l12 8-12 8"/></g>
-<g class="hand" fill="none" stroke="#2433E6" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M272 452c60-6 118-5 176 0 4 28 3 56-1 84-58 5-116 5-174 0-5-28-5-56-1-84z"/><path d="M452 494c60 14 120 10 168-14M606 474l16 4-6 16"/></g>
-<g font-family="Oswald,Arial Narrow,sans-serif" font-size="33" font-weight="300" text-anchor="middle" fill="#0d0d0d"><text x="98" y="240">distance</text><text x="98" y="278">sensor</text><text x="360" y="256">arduino</text><text x="622" y="80">lcd display</text><text x="622" y="257">sound</text><text x="622" y="434">two servos</text><text x="360" y="506" fill="#2433E6">own 5v supply</text></g></svg></div>
-    <div class="say"><h3>fishing game</h3><p>An Arduino game that senses, moves, and answers back. It kept resetting until I found out why.</p><span class="go">see the fix</span></div></a>
-  <div class="also"><h3>also made</h3>
-    <div><b>LEGO tribute camera</b><p>A SolidWorks model built part by part into a full assembly, customised for Rose-Hulman's 150th anniversary. 2025</p></div>
-    <div><b>Bottle drum</b><p>An instrument made from recycled plastic bottles, tuned by testing shapes, sizes, and layouts. 2025</p></div></div>
 </section>
 <section class="about" id="about">
   <h2>about</h2>
@@ -55,31 +44,23 @@
     <div><dt>Software</dt><dd>SolidWorks, AutoCAD, Blender, MATLAB, Python</dd></div>
     <div><dt>Making</dt><dd>Mechanism design, FDM printing, prototype assembly</dd></div></dl></div>
 </section>
+<section class="work" id="projects">
+  <h2>projects <svg class="mark" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M4 18C70 8 180 6 296 12M22 26C100 18 190 18 262 21"/></svg></h2>
+  <a class="job one" href="rocking-horse/"><div class="pic"><img src="assets/horse-crank.jpg" alt="The crank disk, link, and motor of the rocking horse, with the disk in blue" loading="lazy" width="1600" height="1100"></div>
+    <div class="say"><h3>rocking horse</h3><p>One motor, one disk, one link. Take the 3D model apart and see how it rocks.</p><span class="go">see it move in 3D</span></div></a>
+  <a class="job two" href="spaghetti-bridge/"><div class="pic"><img src="assets/bridge-card.jpg" alt="3D model of the spaghetti arch bridge, with the centre joint in blue" loading="lazy" width="1600" height="1100"></div>
+    <div class="say"><h3>spaghetti bridge</h3><p>242 g of pasta and epoxy that held 11 kg and took second place.</p><span class="go">see how it failed first</span></div></a>
+  <a class="job three" href="fishing-game/"><div class="pic"><img src="assets/fishing-card.jpg" alt="3D model of the fishing game, its arm above a blue fish" loading="lazy" width="1600" height="1100"></div>
+    <div class="say"><h3>fishing game</h3><p>A board that finds a fish and catches it by itself. It kept resetting until I found out why.</p><span class="go">see the fix</span></div></a>
+  <div class="also"><h3>also made</h3>
+    <div><b>LEGO tribute camera</b><p>A SolidWorks model built part by part into a full assembly, customised for Rose-Hulman's 150th anniversary. 2025</p></div>
+    <div><b>Bottle drum</b><p>An instrument made from recycled plastic bottles, tuned by testing shapes, sizes, and layouts. 2025</p></div></div>
+</section>
 <section class="contact" id="contact"><h2>let's build something</h2><a class="mail" href="mailto:renr@rose-hulman.edu">renr@rose-hulman.edu</a><p>Based in Terre Haute, Indiana. Open to relocation.</p></section>
 </main>
 <footer class="foot"><span>© 2026 Iris (Ran) Ren</span><a href="#top">back to top</a></footer>
 <script>addEventListener("scroll", () => document.body.classList.toggle("past", scrollY > innerHeight * .5), { passive: true });</script>
-<script type="module">
-import * as THREE from "three";
-import { buildHorse, V, BLUE } from "./assets/horse.js";
-const box = document.querySelector("#toy"), reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
-renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
-const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(26, 1, 5, 4000), look = V(4, 66, 0);
-const { mechanism, parts } = await buildHorse(scene); parts.disk.material.color.copy(BLUE);
-let turn = 0, last = 0, az = 38, el = 20, wantAz = 38, wantEl = 20, seen = true;
-function size() { const w = box.clientWidth, h = box.clientHeight; renderer.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); draw(); }
-function draw() {
-  const a = az * Math.PI / 180, e = el * Math.PI / 180, d = (cam.aspect < 1.1 ? 134 : 130) / Math.tan(cam.fov * Math.PI / 360) / Math.min(1, cam.aspect * .92);
-  cam.position.set(Math.sin(a) * Math.cos(e), Math.sin(e), Math.cos(a) * Math.cos(e)).multiplyScalar(d).add(look); cam.lookAt(look); mechanism(turn, 0); renderer.render(scene, cam);
-}
-function frame(ms) { if (!seen) return; const dt = Math.min(.05, (ms - last) / 1000 || 0); last = ms; turn += dt * 1.6; az += (wantAz - az) * dt * 4; el += (wantEl - el) * dt * 4; draw(); requestAnimationFrame(frame); }
-box.appendChild(renderer.domElement); size(); box.classList.add("live"); addEventListener("resize", size);
-if (!reduce) {
-  addEventListener("pointermove", e => { if (e.pointerType === "mouse") { wantAz = 38 + (e.clientX / innerWidth - .5) * 34; wantEl = 20 + (e.clientY / innerHeight - .5) * 12; } });
-  new IntersectionObserver(([x]) => { const was = seen; seen = x.isIntersecting; if (seen && !was) { last = performance.now(); requestAnimationFrame(frame); } }).observe(box);
-  requestAnimationFrame(frame);
-}
-</script>
+<script type="module" src="assets/cover.js?v=3"></script>
+<script>/* if 3D cannot run, show a still picture */ setTimeout(() => { const b = document.querySelector("#stack"); if (!b.classList.contains("live")) { const i = new Image(); i.src = "assets/horse-hero.jpg"; i.alt = ""; const a = document.querySelector("#pick"); a.href = "rocking-horse/"; a.prepend(i); } }, 8000);</script>
 </body>
 </html>

@@ -4,8 +4,8 @@ export const V = (x, y, z) => new THREE.Vector3(x, y, z);
 export const BLUE = new THREE.Color(0x2433E6);
 export async function buildHorse(scene) {
 const data = await fetch(new URL("./horse.json", import.meta.url)).then(r => { if (!r.ok) throw new Error("model " + r.status); return r.json(); });
-scene.add(new THREE.HemisphereLight(0xffffff, 0xb9c0cc, 1.75));
-const sun = new THREE.DirectionalLight(0xffffff, 1.9); sun.position.set(120, 320, 200); sun.castShadow = true;
+scene.add(new THREE.HemisphereLight(0xffffff, 0xf0dcd2, 2.35));
+const sun = new THREE.DirectionalLight(0xffffff, 1.55); sun.position.set(120, 320, 200); sun.castShadow = true;
 sun.shadow.mapSize.set(2048, 2048); sun.shadow.radius = 5; sun.shadow.bias = -.0006; sun.shadow.normalBias = .6;
 Object.assign(sun.shadow.camera, { left: -190, right: 190, top: 190, bottom: -190, near: 50, far: 800 }); scene.add(sun);
 
@@ -25,8 +25,8 @@ function part(name, color, parent) {
 }
 const grp = () => { const g = new THREE.Group(); scene.add(g); return g; };
 const horse = grp(), diskG = grp(), linkG = grp(), motorG = grp(), coverG = grp(), baseG = grp(), innerG = grp();
-part("body", 0xE4E6EA, horse); part("rockers", 0xE4E6EA, horse); part("disk", 0xC6CAD1, diskG); part("link", 0xC6CAD1, linkG);
-part("motor", 0x9BA1AB, motorG); part("cover", 0xD3D6DC, coverG); part("base", 0xEDEEF1, baseG); part("inner", 0xD3D6DC, innerG);
+part("body", 0xFF7A59, horse); part("rockers", 0xFFC03D, horse); part("disk", 0x2433E6, diskG); part("link", 0xFFC03D, linkG);
+part("motor", 0x6E7BF2, motorG); part("cover", 0x9AA4F7, coverG); part("base", 0xF9E6CF, baseG); part("inner", 0xF2D5B0, innerG);
 const home = { motor: V(52.5, 39.895, -71), cover: V(83.5, 37.895, -45), inner: V(31.32, 2, 25.885) };
 motorG.rotation.x = Math.PI / 2; coverG.rotation.y = Math.PI / 2;
 
