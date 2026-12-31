@@ -4,14 +4,14 @@
 const ZH = {
 /* menu, footer */
 "about": "关于我", "projects": "项目", "contact": "联系", "Projects": "项目", "About": "关于", "About me": "关于我", "Experience": "经历", "Skills": "技能", "Contact": "联系", "Email": "邮箱", "Location": "地点",
-"Terre Haute, Indiana, USA": "美国印第安纳州 Terre Haute", "Open to relocation": "可以搬到其他城市", "Back to top": "回到顶部", "Main": "主菜单", "Footer": "页脚",
+"Terre Haute, Indiana, USA": "美国印第安纳州 Terre Haute", "Open to relocation": "可以搬到其他城市", "© 2026 Iris (Ran) Ren.": "© 2026 任然（Iris Ren）", "Back to top": "回到顶部", "Main": "主菜单", "Footer": "页脚",
 /* project names */
 "Fishing game": "钓鱼游戏", "fishing game": "钓鱼游戏", "Rocking horse": "摇摇马", "rocking horse": "摇摇马", "Tribute camera": "纪念相机", "tribute camera": "纪念相机", "Spaghetti bridge": "意面桥", "spaghetti bridge": "意面桥", "Bottle drum": "瓶子鼓", "next project": "下一个项目",
 /* home */
-"Iris Ren | Mechanical Engineer": "Iris Ren | 机械工程师",
-"Iris (Ran) Ren, mechanical engineering student at Rose-Hulman. Mechanisms, CAD, and working prototypes.": "Iris (Ran) Ren，Rose-Hulman 机械工程专业学生。机构设计、CAD 和能动的原型。",
+"Iris Ren | Mechanical Engineer": "任然 Iris Ren | 机械工程师",
+"Iris (Ran) Ren, mechanical engineering student at Rose-Hulman. Mechanisms, CAD, and working prototypes.": "任然（Iris Ren），Rose-Hulman 机械工程专业学生。机构设计、CAD 和能动的原型。",
 "catches its own fish": "自己会钓鱼", "one motor, one link": "只用一个电机", "spot the 150": "找找 150 在哪",
-"Drawn by": "设计", "Iris Ren, mechanical engineering student": "Iris Ren，机械工程专业学生", "School": "学校", "Rose-Hulman, 2028": "Rose-Hulman，2028 届", "Terre Haute, IN": "印第安纳州 Terre Haute", "Status": "状态",
+"Drawn by": "设计", "Iris Ren, mechanical engineering student": "任然（Iris Ren），机械工程专业学生", "School": "学校", "Rose-Hulman, 2028": "Rose-Hulman，2028 届", "Terre Haute, IN": "印第安纳州 Terre Haute", "Status": "状态",
 "Open to a Summer 2027 internship in mechanical design or prototyping": "正在找 2027 年暑期实习，方向是机械设计或原型制作",
 "I turn SolidWorks models into": "我把 SolidWorks 模型做成", "perfect": "完美的", "real": "真实的", "parts I can hold, test, and fix.": "零件，拿在手里测试，再改到好用。",
 "I study mechanical engineering at Rose-Hulman, where I also grade the engineering graphics courses, hence the corrections. Each August I help new international students settle in.": "我在 Rose-Hulman 读机械工程，也负责批改工程制图课的作业，所以这一页上也有批改的痕迹。每年八月，我会帮新来的国际学生安顿下来。",
@@ -30,7 +30,7 @@ const ZH = {
 "loading model": "模型加载中", "your turn": "轮到你了", "try it": "动手试试", "open 3D view": "打开 3D 模型", "drag to turn, pinch or scroll to zoom": "拖动旋转，双指或滚轮缩放", "apart": "拆开", "motion": "动起来", "done": "完成", "Zoom in": "放大", "Zoom out": "缩小", "3D view controls": "3D 模型控制",
 "Turn it around, zoom in, or pull it apart.": "可以旋转、放大，也可以把它拆开。",
 /* rocking horse */
-"Rocking Horse | Iris Ren": "摇摇马 | Iris Ren", "A motorised rocking horse, modelled in SolidWorks. Turn it, zoom in, take it apart.": "用 SolidWorks 设计的电动摇摇马。可以旋转、放大、拆开看。",
+"Rocking Horse | Iris Ren": "摇摇马 | 任然 Iris Ren", "A motorised rocking horse, modelled in SolidWorks. Turn it, zoom in, take it apart.": "用 SolidWorks 设计的电动摇摇马。可以旋转、放大、拆开看。",
 "A motorised rocking horse, modelled in SolidWorks. Scroll to see how it moves.": "用 SolidWorks 设计的电动摇摇马。往下滑，看它是怎么动的。",
 "the crank": "曲柄", "The motor turns a small disk. Its second hole sits off centre, so every turn becomes a push and a pull.": "电机带动一个小圆盘。圆盘上的第二个孔不在圆心，所以每转一圈，就会推一下、拉一下。", "7.5 mm off centre": "偏离圆心 7.5 mm",
 "the link": "连杆", "One short link joins the disk to the front of the rocker. It is the only thing that moves the horse.": "一根短连杆把圆盘和摇脚的前端连起来。整匹马就靠它来动。", "17 mm between holes": "两孔相距 17 mm",
@@ -41,7 +41,7 @@ const ZH = {
 "the real one": "实物", "I checked fits, alignment, and assembly order in SolidWorks, then 3D printed the parts and put together a working prototype to test the motion.": "我先在 SolidWorks 里检查了配合、对齐和装配顺序，再把零件 3D 打印出来，装成一个能动的原型来测试。", "The model above is the same assembly file. Its motion is worked out from the real dimensions.": "上面的模型就是同一个装配体文件，动作是按真实尺寸算出来的。",
 "There is a number hidden in it.": "里面藏着一个数字。",
 /* tribute camera */
-"Tribute Camera | Iris Ren": "纪念相机 | Iris Ren", "A film camera modelled in SolidWorks for Rose-Hulman's 150th anniversary. Turn it, zoom in, take it apart.": "为 Rose-Hulman 建校 150 周年用 SolidWorks 设计的电影摄影机。可以旋转、放大、拆开看。",
+"Tribute Camera | Iris Ren": "纪念相机 | 任然 Iris Ren", "A film camera modelled in SolidWorks for Rose-Hulman's 150th anniversary. Turn it, zoom in, take it apart.": "为 Rose-Hulman 建校 150 周年用 SolidWorks 设计的电影摄影机。可以旋转、放大、拆开看。",
 "A film camera with a number hidden in it, modelled in SolidWorks. Scroll to find it.": "用 SolidWorks 设计的电影摄影机，里面藏着一个数字。往下滑，找找看。",
 "the 150": "150", "The film reels on top spell out 150, for Rose-Hulman's 150th anniversary.": "顶上的胶片盘拼成了 150，纪念 Rose-Hulman 建校 150 周年。", "found it": "找到了",
 "the R": "红色的 R", "Rose-Hulman's red R sits on a round badge, just above the tripod.": "Rose-Hulman 的红色 R 在一块圆形徽章上，就在三脚架上方。", "raised 3 mm": "凸起 3 mm",
@@ -52,7 +52,7 @@ const ZH = {
 "all in one file": "全在一个文件里", "I made it for EM104, the graphics course I later graded. The whole camera is a single SolidWorks part with 15 separate bodies: mostly extrudes and cuts, with lofts, sweeps, and shells where a box would not do.": "这是我在 EM104 制图课上做的，后来我也负责批改这门课的作业。整台相机是一个 SolidWorks 零件，里面有 15 个实体。大部分用拉伸和切除做成，方块做不出来的地方用了放样、扫描和抽壳。", "The model above comes straight from that file, colours included. I set the crank turning just for this page.": "上面的模型直接来自那个文件，颜色也是。摇把的转动是我专门为这个网页加的。",
 "242 g that held 11 kg.": "242 g，撑起了 11 kg。",
 /* fishing game */
-"Fishing Game | Iris Ren": "钓鱼游戏 | Iris Ren",
+"Fishing Game | Iris Ren": "钓鱼游戏 | 任然 Iris Ren",
 "A board that catches its own fish. It scans, swings an arm over, picks the fish up with a magnet, and drops it in the drop zone.": "一块自己会钓鱼的板子。它先扫描，再把机械臂转过去，用磁铁吸起鱼，放到指定的位置。",
 "When": "时间", "Team": "团队", "My part": "我负责", "Built with": "用到的", "Limit": "限制", "March to June 2026": "2026 年 3 月到 6 月", "Three people": "三个人", "Design, build, and code": "设计、制作和编程", "Arduino, VL53L0X distance sensor, two servos, LCD, wood box, 3D-printed arm and fish": "Arduino、VL53L0X 测距传感器、两个舵机、LCD 屏、木盒、3D 打印的机械臂和鱼",
 "steps per catch": "钓一次的步骤", "servos": "舵机", "distance sensor": "测距传感器", "square board": "方形底板边长",
@@ -64,7 +64,7 @@ const ZH = {
 "distance": "测距", "sensor": "传感器", "arduino": "Arduino", "lcd display": "LCD 屏", "sound": "声音", "two servos": "两个舵机", "own 5v supply": "独立电源", "How the parts connect": "各个部分怎么连接", "Take the 3D model apart.": "把 3D 模型拆开看看。",
 "The purple arm lowering its magnet onto a fish on the painted board": "紫色机械臂把磁铁放到彩绘底板上的鱼上", "Cardboard prototype of the arm with a distance sensor and wires": "机械臂的纸板原型，带测距传感器和电线", "System diagram: a distance sensor feeds the Arduino, which drives two servos, an LCD display and sound. The servos have their own 5 volt supply.": "系统图：测距传感器连接 Arduino，Arduino 控制两个舵机、LCD 屏和声音。舵机有独立的 5 伏电源。",
 /* spaghetti bridge */
-"Spaghetti Bridge | Iris Ren": "意面桥 | Iris Ren",
+"Spaghetti Bridge | Iris Ren": "意面桥 | 任然 Iris Ren",
 "242 grams of pasta and epoxy. It held 11 kg and took second place.": "242 克的意面和环氧胶，撑起了 11 kg，拿了第二名。", "July 2023, Johns Hopkins Engineering Innovation": "2023 年 7 月，约翰斯·霍普金斯大学 Engineering Innovation 项目", "Tension members, then building and testing together": "受拉杆件，之后一起制作和测试", "250 g for the whole bridge": "整座桥不超过 250 g",
 "A 242 g spaghetti bridge that held 11 kg.": "一座 242 g 的意面桥，撑起了 11 kg。",
 "its own weight": "自身重量的倍数", "load it held": "承重", "of pasta and epoxy": "意面加环氧胶", "place": "名次", "2nd": "第 2", "The final bridge, 241.76 g": "最终的桥，241.76 g",
@@ -85,16 +85,16 @@ if (lang === "zh") root.lang = "zh-Hans";
 function font() { if (document.querySelector("#zhfont")) return; const l = document.createElement("link"); l.id = "zhfont"; l.rel = "stylesheet"; l.href = "https://fonts.googleapis.com/css2?family=Long+Cang&family=Noto+Sans+SC:wght@400;500;600;900&display=swap"; document.head.append(l); }
 if (lang === "zh") font();
 function collect() {
-  spots = []; const add = (en, set) => { if (/[A-Za-z]/.test(en)) spots.push({ en, key: norm(en), set }); };
+  spots = []; const add = (en, set, zh) => { if (/[A-Za-z]/.test(en)) spots.push({ en, key: norm(en), set, zh }); };
   const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentElement.closest("script,style,noscript,.lang") ? 2 : 1 });
-  for (let n; (n = w.nextNode());) { const t = n; add(t.data, s => { t.data = s; }); }
+  for (let n; (n = w.nextNode());) { const t = n; add(t.data, s => { t.data = s; }, t.parentElement.dataset.zh); }
   for (const e of document.querySelectorAll("[alt],[aria-label]:not(.lang)")) for (const a of ["alt", "aria-label"]) if (e.getAttribute(a)) add(e.getAttribute(a), s => e.setAttribute(a, s));
   for (const e of document.querySelectorAll('meta[name="description"],meta[property="og:title"],meta[property="og:description"]')) add(e.content, s => { e.content = s; });
   add(document.title, s => { document.title = s; });
 }
 function show() {
   if (!spots) collect(); const zh = lang === "zh"; root.lang = zh ? "zh-Hans" : "en"; if (zh) font();
-  for (const s of spots) s.set(zh ? ZH[s.key] ?? s.en : s.en);
+  for (const s of spots) s.set(zh ? s.zh ?? ZH[s.key] ?? s.en : s.en);
   const b = document.querySelector(".lang"); b.textContent = zh ? "EN" : "中文"; b.lang = zh ? "en" : "zh-Hans"; b.setAttribute("aria-label", zh ? "Switch to English" : "切换到中文");
   dispatchEvent(new Event("resize"));
 }
