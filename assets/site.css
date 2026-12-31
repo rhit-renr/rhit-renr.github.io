@@ -85,3 +85,4 @@ figcaption { padding-top:10px; font:400 17px/1.3 var(--hand); color:var(--blue);
 @media (max-width:760px) { :lang(zh) .tag .pen { font-size:19px; } }
 :lang(zh) .scrolly h2 { font-weight:700; }
 :lang(zh) .sheet h1 { font-weight:900; letter-spacing:.02em; position:relative; top:.035em; }
+@media (min-width:1101px) { .sheet { padding-bottom:12px; } .stack { min-height:348px; } }

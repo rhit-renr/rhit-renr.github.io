@@ -20,13 +20,16 @@ const items = [fishing, horse, camera].map(g => {
 const proxy = (g, w, h, d, x, y, z) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), new THREE.MeshBasicMaterial({ visible: false })); m.position.set(x, y, z); g.add(m); return m; };
 const hit = [proxy(camera, 210, 230, 180, 0, 115, -20), proxy(camera, 150, 210, 90, -25, 330, 0), proxy(camera, 100, 90, 70, 85, 396, 0), proxy(fishing, 412, 112, 412, 0, 56, 0), proxy(fishing, 110, 170, 110, -120, 190, -130), proxy(horse, 172, 40, 172, 0, 20, 0), proxy(horse, 165, 125, 60, -4, 100, 0)];
 const GREY = new THREE.Color(0xDCDDE0);
-let tall = false, active = null, auto = 0, px = 0, want = 0, el = 13, dist = 1, seen = true, last = 0, sec = reduce ? 3.6 : 0;
+let tall = false, pad = 0, active = null, auto = 0, px = 0, want = 0, el = 13, dist = 1, seen = true, last = 0, sec = reduce ? 3.6 : 0;
 const put = (i, x, z, k, deg, front) => { const it = items[i]; it.g.position.set(x, 0, z); it.g.scale.setScalar(k); it.ry = deg * Math.PI / 180; it.front = front; };
 function size() {
-  const w = box.clientWidth, h = box.clientHeight; tall = w / h < 1.3; renderer.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); let fit;
+  const w = box.clientWidth, h0 = box.clientHeight; tall = w / h0 < 1.3; /* the picture reaches above its box, so tall models are never cut off in short windows */ pad = tall ? 0 : Math.round(w * .06); const h = h0 + pad; link.style.top = -pad + "px"; renderer.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); let fit;
   if (tall) { put(0, 0, -860, .85, -34, 245); put(1, -196, 190, 1.22, -34, 150); put(2, 205, 190, .62, -32, 150); el = 21; look.set(0, 40, -230); fit = 790 / w * h; }
-  else { put(0, -480, 0, .8, -3, 235); put(1, 40, 0, 1.7, -34, 235); put(2, 505, 0, .82, -30, 235); el = 13; look.set(0, 96, 0); fit = 1500 / w * h; }
+  else { put(0, -480, 0, .8, -3, 235); put(1, 40, 0, 1.7, -34, 235); put(2, 505, 0, .77, -30, 235); el = 13; look.set(0, 96 + pad * 750 / w / Math.cos(el * Math.PI / 180), 0); fit = 1500 / w * h; }
   dist = fit / 2 / Math.tan(cam.fov * Math.PI / 360); draw(0);
+  /* the title block hangs over the tribute camera: shrink the camera until it stands clear of it */
+  const b = document.querySelector(".block").getBoundingClientRect(), r = link.getBoundingClientRect();
+  if (!tall && b.top < r.top) { let k = .77; while (k > .45 && r.top + (1 - v.set(505, 450 * k, 0).project(cam).y) / 2 * r.height < b.bottom + 14) k -= .01; put(2, 505, 0, k, -30, 235); draw(0); }
 }
 function draw(dt) {
   const e = el * Math.PI / 180; cam.position.set(0, Math.sin(e), Math.cos(e)).multiplyScalar(dist).add(look); cam.lookAt(look);
@@ -37,13 +40,13 @@ function draw(dt) {
     for (const { m, c } of it.mats) m.color.copy(c).lerp(GREY, it.dim);
     for (const l of it.lines) l.opacity = 1 - it.dim * .6;
     it.tag.classList.toggle("on", on); v.set(it.g.position.x, 0, it.g.position.z + it.front).project(cam);
-    it.tag.style.transform = `translate(${(v.x + 1) / 2 * box.clientWidth}px,${(1 - v.y) / 2 * box.clientHeight}px) translateX(-50%)`;
+    it.tag.style.transform = `translate(${(v.x + 1) / 2 * box.clientWidth}px,${(1 - v.y) / 2 * (box.clientHeight + pad) - pad}px) translateX(-50%)`;
   }
   renderer.render(scene, cam);
 }
 function frame(ms) { if (!seen) return; const dt = Math.min(.05, (ms - last) / 1000 || .016); last = ms; if (!reduce) sec += dt; px += (want - px) * dt * 4; draw(dt); requestAnimationFrame(frame); }
 const ray = new THREE.Raycaster(), pt = new THREE.Vector2();
-function pick(e) { const r = box.getBoundingClientRect(); pt.set((e.clientX - r.left) / r.width * 2 - 1, 1 - (e.clientY - r.top) / r.height * 2); ray.setFromCamera(pt, cam); const h = ray.intersectObjects(hit)[0]; return h ? h.object.parent.name : null; }
+function pick(e) { const r = link.getBoundingClientRect(); pt.set((e.clientX - r.left) / r.width * 2 - 1, 1 - (e.clientY - r.top) / r.height * 2); ray.setFromCamera(pt, cam); const h = ray.intersectObjects(hit)[0]; return h ? h.object.parent.name : null; }
 function set(name) { active = name; if (name) link.href = name + "/"; else link.removeAttribute("href"); }
 link.addEventListener("pointermove", e => { if (e.pointerType === "mouse") set(pick(e)); });
 link.addEventListener("pointerdown", e => { set(pick(e)); clearInterval(auto); });
@@ -52,6 +55,6 @@ for (const { tag, g } of items) { for (const n of ["pointerenter", "focus"]) tag
 if (!reduce) addEventListener("pointermove", e => { if (e.pointerType === "mouse") want = e.clientX / innerWidth - .5; });
 /* no cursor on touch screens: each project takes a turn */
 if (touch && !reduce) { let n = -1; auto = setInterval(() => { if (seen) { n = (n + 1) % 4; active = items[n]?.g.name || null; } }, 2600); }
-link.appendChild(renderer.domElement); size(); box.classList.add("live"); addEventListener("resize", size);
+link.appendChild(renderer.domElement); size(); box.classList.add("live"); addEventListener("resize", size); document.fonts?.ready.then(size);
 new IntersectionObserver(([x]) => { const was = seen; seen = x.isIntersecting; if (seen && !was) { last = performance.now(); requestAnimationFrame(frame); } }).observe(box);
 requestAnimationFrame(frame);
