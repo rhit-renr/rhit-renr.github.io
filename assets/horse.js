@@ -4,11 +4,6 @@ export const V = (x, y, z) => new THREE.Vector3(x, y, z);
 export const BLUE = new THREE.Color(0x2433E6);
 export async function buildHorse(scene) {
 const data = await fetch(new URL("./horse.json", import.meta.url)).then(r => { if (!r.ok) throw new Error("model " + r.status); return r.json(); });
-scene.add(new THREE.HemisphereLight(0xffffff, 0xf0dcd2, 2.35));
-const sun = new THREE.DirectionalLight(0xffffff, 1.55); sun.position.set(120, 320, 200); sun.castShadow = true;
-sun.shadow.mapSize.set(2048, 2048); sun.shadow.radius = 5; sun.shadow.bias = -.0006; sun.shadow.normalBias = .6;
-Object.assign(sun.shadow.camera, { left: -190, right: 190, top: 190, bottom: -190, near: 50, far: 800 }); scene.add(sun);
-
 /* ---------- parts, straight from the CAD file (units: mm) ---------- */
 const bin = (s, T) => { const b = atob(s), u = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return new T(u.buffer); };
 const parts = {};
@@ -17,16 +12,16 @@ function part(name, color, parent) {
   g.setAttribute("position", new THREE.BufferAttribute(Float32Array.from(bin(d.p, Int16Array), v => v / 100), 3));
   g.setAttribute("normal", new THREE.BufferAttribute(bin(d.n, Int8Array), 3, true));
   g.setIndex(new THREE.BufferAttribute(bin(d.i, Uint16Array), 1));
-  const m = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ color, roughness: .82, metalness: 0, polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1 }));
+  const m = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ color, roughness: .5, metalness: 0, polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1 }));
   m.castShadow = m.receiveShadow = true;
   const eg = new THREE.BufferGeometry(); eg.setAttribute("position", new THREE.BufferAttribute(Float32Array.from(bin(d.e, Int16Array), v => v / 100), 3));
-  m.add(new THREE.LineSegments(eg, new THREE.LineBasicMaterial({ color: 0x15171c, transparent: true })));
+  m.add(new THREE.LineSegments(eg, new THREE.LineBasicMaterial({ color: 0x6d7078, transparent: true }))); m.children[0].visible = false; /* edges only show when a part is see-through */
   m.userData = { own: new THREE.Color(color), hot: 0, see: 1 }; parent.add(m); parts[name] = m; return m;
 }
 const grp = () => { const g = new THREE.Group(); scene.add(g); return g; };
 const horse = grp(), diskG = grp(), linkG = grp(), motorG = grp(), coverG = grp(), baseG = grp(), innerG = grp();
-part("body", 0xFF7A59, horse); part("rockers", 0xFFC03D, horse); part("disk", 0x2433E6, diskG); part("link", 0xFFC03D, linkG);
-part("motor", 0x6E7BF2, motorG); part("cover", 0x9AA4F7, coverG); part("base", 0xF9E6CF, baseG); part("inner", 0xF2D5B0, innerG);
+part("body", 0xF0603F, horse); part("rockers", 0xEDC48A, horse); part("disk", 0x2433E6, diskG); part("link", 0xF2B544, linkG);
+part("motor", 0x3A3D46, motorG); part("cover", 0xC9CCD3, coverG); part("base", 0xF3F0EA, baseG); part("inner", 0xDDBB8C, innerG);
 const home = { motor: V(52.5, 39.895, -71), cover: V(83.5, 37.895, -45), inner: V(31.32, 2, 25.885) };
 motorG.rotation.x = Math.PI / 2; coverG.rotation.y = Math.PI / 2;
 

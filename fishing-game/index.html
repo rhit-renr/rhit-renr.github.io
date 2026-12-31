@@ -12,15 +12,17 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23ffffff'/%3E%3Ctext x='32' y='48' font-family='Arial Narrow,Arial' font-size='44' text-anchor='middle' fill='%232433E6'%3Ei%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400&family=Space+Mono:wght@400;700&family=Mrs+Saint+Delafield&display=swap">
-<link rel="stylesheet" href="../assets/site.css?v=3">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Architects+Daughter&amp;family=Figtree:wght@400;500;600;700&amp;family=Gabarito:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../assets/site.css?v=24">
+<script src="../assets/lang.js?v=3"></script>
 </head>
 <body id="top">
-<header class="top"><a class="me" href="../">Iris Ren</a><nav aria-label="Main"><a href="../#about">about</a><a href="../#projects">projects</a><a href="../#contact">contact</a></nav></header>
+<header class="top"><a class="me" href="../">Iris Ren</a><nav aria-label="Main"><a href="../#about">about</a><a href="../#projects">projects</a><a href="../#contact">contact</a><button class="lang" type="button" lang="zh-Hans" aria-label="切换到中文">中文</button></nav></header>
 <main class="case">
 <h1>fishing game</h1>
 <div class="lede"><p class="big">A board that catches its own fish. It scans, swings an arm over, picks the fish up with a magnet, and drops it in the drop zone.</p>
 <dl><div><dt>When</dt><dd>March to June 2026</dd></div><div><dt>Team</dt><dd>Three people</dd></div><div><dt>My part</dt><dd>Design, build, and code</dd></div><div><dt>Built with</dt><dd>Arduino, VL53L0X distance sensor, two servos, LCD, wood box, 3D-printed arm and fish</dd></div></dl></div>
+<dl class="nums" style="--tint:#E3E6F3"><div><dt>steps per catch</dt><dd>6</dd></div><div><dt>servos</dt><dd>2</dd></div><div><dt>distance sensor</dt><dd>1</dd></div><div><dt>square board</dt><dd>406<small>mm</small></dd></div></dl>
 <figure class="full"><img src="../assets/fishing-catch.jpg" alt="The purple arm lowering its magnet onto a fish on the painted board"><figcaption>The arm lowers its magnet onto the fish</figcaption></figure>
 <section class="chap"><h2>it kept resetting</h2><div><p>The servos drew more current than the board could give them. Every hard move pulled the voltage down and restarted the whole game.</p><p>I gave the servos their own 5 V supply. The resets stopped and the motion became steady. I also found and cleared pin conflicts between the parts.</p></div></section>
 <section class="chap"><h2>catching gently</h2><div><p>Our first magnet was too strong, and the hook swung around when it grabbed a fish. We used a weaker one and made the arm pause before it lifts.</p><p>The sensor also gave wrong readings, so we slowed the scan down. Loose wires got soldered.</p></div></section>
@@ -32,6 +34,12 @@
 <g font-family="Oswald,Arial Narrow,sans-serif" font-size="33" font-weight="300" text-anchor="middle" fill="#0d0d0d"><text x="98" y="240">distance</text><text x="98" y="278">sensor</text><text x="360" y="256">arduino</text><text x="622" y="80">lcd display</text><text x="622" y="257">sound</text><text x="622" y="434">two servos</text><text x="360" y="506" fill="#2433E6">own 5v supply</text></g></svg><figcaption>How the parts connect</figcaption></figure>
 <a class="next" href="../rocking-horse/"><span>next project</span><strong>rocking horse</strong><p>Take the 3D model apart.</p></a>
 </main>
-<footer class="foot"><span>© 2026 Iris (Ran) Ren</span><a href="#top">back to top</a></footer>
+<footer class="foot"><nav aria-label="Footer">
+  <div><h3>Projects</h3><a href="../fishing-game/">Fishing game</a><a href="../rocking-horse/">Rocking horse</a><a href="../tribute-camera/">Tribute camera</a><a href="../spaghetti-bridge/">Spaghetti bridge</a></div>
+  <div><h3>About</h3><a href="../#about">About me</a><a href="../#experience">Experience</a><a href="../#skills">Skills</a></div>
+  <div><h3>Contact</h3><a href="mailto:renr@rose-hulman.edu">Email</a><a href="https://www.linkedin.com/in/iris-ren-252304348" target="_blank" rel="noopener">LinkedIn</a></div>
+  <div><h3>Location</h3><p>Terre Haute, Indiana, USA</p><p>Open to relocation</p></div></nav>
+  <div class="end"><span>© 2026 Iris (Ran) Ren.</span><a href="#top">Back to top</a></div></footer>
+<script>siteLang.start()</script>
 </body>
 </html>

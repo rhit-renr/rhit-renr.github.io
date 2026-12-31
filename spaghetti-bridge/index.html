@@ -12,15 +12,17 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23ffffff'/%3E%3Ctext x='32' y='48' font-family='Arial Narrow,Arial' font-size='44' text-anchor='middle' fill='%232433E6'%3Ei%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400&family=Space+Mono:wght@400;700&family=Mrs+Saint+Delafield&display=swap">
-<link rel="stylesheet" href="../assets/site.css?v=3">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Architects+Daughter&amp;family=Figtree:wght@400;500;600;700&amp;family=Gabarito:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../assets/site.css?v=24">
+<script src="../assets/lang.js?v=3"></script>
 </head>
 <body id="top">
-<header class="top"><a class="me" href="../">Iris Ren</a><nav aria-label="Main"><a href="../#about">about</a><a href="../#projects">projects</a><a href="../#contact">contact</a></nav></header>
+<header class="top"><a class="me" href="../">Iris Ren</a><nav aria-label="Main"><a href="../#about">about</a><a href="../#projects">projects</a><a href="../#contact">contact</a><button class="lang" type="button" lang="zh-Hans" aria-label="切换到中文">中文</button></nav></header>
 <main class="case">
 <h1>spaghetti bridge</h1>
 <div class="lede"><p class="big">242 grams of pasta and epoxy. It held 11 kg and took second place.</p>
 <dl><div><dt>When</dt><dd>July 2023, Johns Hopkins Engineering Innovation</dd></div><div><dt>Team</dt><dd>Three people</dd></div><div><dt>My part</dt><dd>Tension members, then building and testing together</dd></div><div><dt>Limit</dt><dd>250 g for the whole bridge</dd></div></dl></div>
+<dl class="nums" style="--tint:#F5EBD3"><div><dt>its own weight</dt><dd>45×</dd></div><div><dt>load it held</dt><dd>11<small>kg</small></dd></div><div><dt>of pasta and epoxy</dt><dd>242<small>g</small></dd></div><div><dt>place</dt><dd>2nd</dd></div></dl>
 <figure class="full"><img src="../assets/bridge-final.jpg" alt="Finished arch bridge on a scale that reads 241.76 grams" width="1600" height="1200"><figcaption>The final bridge, 241.76 g</figcaption></figure>
 <section class="chap"><h2>one point</h2><div><p>We started from a bowstring arch and ran it in a truss simulator. Some members did almost nothing, and others carried too much.</p><p>So we moved every inner member to one point at the centre of the deck. The tension spread out more evenly, and we could size each member: two strands in tension, eight to twelve where the arch could buckle.</p></div></section>
 <section class="chap flip"><figure><img src="../assets/bridge-broken.jpg" alt="Test truss lying on paper with several members snapped" loading="lazy" width="1200" height="1600"><figcaption>After the first load test</figcaption></figure><div><h2>it broke at 4 kg</h2><p>We loaded one side by itself. It failed in the middle of the strands, not at the joints we were worried about.</p><p>The strands were only glued together at the ends, so each one was bending alone. For the final bridge we glued them along their full length and went from two strands to three in tension.</p></div></section>
@@ -29,6 +31,12 @@
 <section class="chap flip"><figure><img src="../assets/bridge-joining.jpg" alt="Two arches held upright by a wire cage while the epoxy dries" loading="lazy" width="1600" height="1200"><figcaption>A wire cage as a jig while the epoxy dried</figcaption></figure><div><h2>what I'd change</h2><p>We predicted 10 kg and got 11. But our simulator was 2D, so we sized the cross pieces between the two arches by feel, and that cost weight.</p><p>Next time I'd model it in 3D and add cross bracing, because the arches wanted to twist under load.</p></div></section>
 <a class="next" href="../fishing-game/"><span>next project</span><strong>fishing game</strong><p>It kept resetting until I found out why.</p></a>
 </main>
-<footer class="foot"><span>© 2026 Iris (Ran) Ren</span><a href="#top">back to top</a></footer>
+<footer class="foot"><nav aria-label="Footer">
+  <div><h3>Projects</h3><a href="../fishing-game/">Fishing game</a><a href="../rocking-horse/">Rocking horse</a><a href="../tribute-camera/">Tribute camera</a><a href="../spaghetti-bridge/">Spaghetti bridge</a></div>
+  <div><h3>About</h3><a href="../#about">About me</a><a href="../#experience">Experience</a><a href="../#skills">Skills</a></div>
+  <div><h3>Contact</h3><a href="mailto:renr@rose-hulman.edu">Email</a><a href="https://www.linkedin.com/in/iris-ren-252304348" target="_blank" rel="noopener">LinkedIn</a></div>
+  <div><h3>Location</h3><p>Terre Haute, Indiana, USA</p><p>Open to relocation</p></div></nav>
+  <div class="end"><span>© 2026 Iris (Ran) Ren.</span><a href="#top">Back to top</a></div></footer>
+<script>siteLang.start()</script>
 </body>
 </html>

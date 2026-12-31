@@ -9,16 +9,15 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23ffffff'/%3E%3Ctext x='32' y='48' font-family='Arial Narrow,Arial' font-size='44' text-anchor='middle' fill='%232433E6'%3Ei%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400&family=Space+Mono:wght@400;700&family=Mrs+Saint+Delafield&display=swap">
-<link rel="stylesheet" href="../assets/site.css?v=3">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Architects+Daughter&amp;family=Figtree:wght@400;500;600;700&amp;family=Gabarito:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../assets/site.css?v=24">
+<script src="../assets/lang.js?v=3"></script>
 <style>
-:root { --ink:#0d0d0d; --blue:#2433E6; --paper:#fff; --side:clamp(20px,3.2vw,48px); color-scheme:light; }
+:root { color-scheme:light; }
 * { box-sizing:border-box; }
-html, body { margin:0; background:var(--paper); color:var(--ink); }
-body { font:400 15px/1.65 "Space Mono",monospace; }
 #stage { position:fixed; inset:0; height:100vh; height:100lvh; }
 #stage canvas { display:block; width:100%; height:100%; }
-#veil { position:fixed; inset:0; z-index:1; pointer-events:none; background:linear-gradient(90deg,#fff 20%,rgba(255,255,255,.86) 32%,rgba(255,255,255,0) 46%); }
+#veil { position:fixed; inset:0; z-index:1; pointer-events:none; background:linear-gradient(90deg,#ffffff 20%,rgba(255,255,255,.86) 32%,rgba(255,255,255,0) 46%); }
 body.free .after, body.free .top { visibility:hidden; }
 body.free #veil { display:none; }
 main { position:relative; z-index:1; pointer-events:none; }
@@ -26,12 +25,12 @@ main { position:relative; z-index:1; pointer-events:none; }
 .step:first-child { min-height:100vh; min-height:100svh; }
 .step:last-child { min-height:100vh; min-height:100svh; }
 .txt { width:min(34vw,440px); }
-h1, h2 { font-family:Oswald,"Arial Narrow",sans-serif; font-weight:300; text-transform:lowercase; letter-spacing:-.02em; margin:0 0 18px; line-height:.98; text-wrap:balance; }
-h1 { font-size:clamp(64px,9vw,148px); margin-bottom:.24em; } h2 { font-size:clamp(46px,5.4vw,88px); }
+h1, h2 { font-family:var(--name); font-weight:400; letter-spacing:-.01em; margin:0 0 18px; line-height:.98; text-wrap:balance; }
+h1 { font-size:clamp(56px,7.4vw,120px); margin-bottom:.24em; } h2 { font-size:clamp(38px,4.4vw,70px); }
 p { margin:0; max-width:38ch; }
-.script { font:400 44px/1 "Mrs Saint Delafield",cursive; color:var(--blue); display:block; margin-bottom:6px; }
-.fig { display:block; margin-top:18px; font-size:13px; color:var(--blue); }
-button { font:400 14px/1 "Space Mono",monospace; color:var(--ink); background:#fff; border:1px solid var(--ink); border-radius:0; min-height:46px; min-width:46px; padding:0 16px; cursor:pointer; pointer-events:auto; }
+.script { font:400 44px/1 var(--hand); color:var(--blue); display:block; margin-bottom:6px; }
+.fig { display:block; margin-top:18px; font:400 19px/1.2 var(--hand); color:var(--blue); }
+button { font:400 14px/1 var(--mono); color:var(--ink); background:#fff; border:1px solid var(--ink); border-radius:0; min-height:46px; min-width:46px; padding:0 16px; cursor:pointer; pointer-events:auto; }
 button:hover, button[aria-pressed="true"] { color:#fff; background:var(--blue); border-color:var(--blue); }
 button:focus-visible { outline:2px solid var(--blue); outline-offset:3px; }
 .go { margin-top:26px; color:#fff; background:var(--blue); border-color:var(--blue); }
@@ -42,18 +41,18 @@ body.free #bar { display:flex; } body.free #hint { display:block; }
 body.free #stage canvas { cursor:grab; touch-action:none; } body.free #stage canvas:active { cursor:grabbing; }
 #msg { position:fixed; inset:auto 0 45% 0; text-align:center; z-index:2; }
 @media (max-width:760px) {
-  #veil { background:linear-gradient(0deg,#fff 30%,rgba(255,255,255,.88) 39%,rgba(255,255,255,0) 47%); }
+  #veil { background:linear-gradient(0deg,#ffffff 30%,rgba(255,255,255,.88) 39%,rgba(255,255,255,0) 47%); }
   .step { align-items:flex-end; padding-bottom:calc(5svh + env(safe-area-inset-bottom,0px)); }
   .step:not(:first-child):not(:last-child) { align-items:center; padding-bottom:0; }
   .step:not(:first-child):not(:last-child) .txt { transform:translateY(29svh); }
-  .txt { width:100%; } h1 { font-size:21vw; margin-bottom:.24em; } h2 { font-size:15vw; margin-bottom:10px; }
+  .txt { width:100%; } h1 { font-size:16vw; margin-bottom:.24em; } h2 { font-size:11.5vw; margin-bottom:10px; }
   .script { font-size:36px; } .fig { margin-top:8px; } .go { margin-top:16px; width:100%; }
   #bar { gap:6px; } #bar button { padding:0 11px; font-size:13px; }
 }
 </style>
 </head>
 <body id="top" class="scrolly">
-<header class="top"><a class="me" href="../">Iris Ren</a><nav aria-label="Main"><a href="../#about">about</a><a href="../#projects">projects</a><a href="../#contact">contact</a></nav></header>
+<header class="top"><a class="me" href="../">Iris Ren</a><nav aria-label="Main"><a href="../#about">about</a><a href="../#projects">projects</a><a href="../#contact">contact</a><button class="lang" type="button" lang="zh-Hans" aria-label="切换到中文">中文</button></nav></header>
 <div id="stage"></div><div id="msg">loading model</div>
 <div id="veil"></div>
 <main>
@@ -65,28 +64,36 @@ body.free #stage canvas { cursor:grab; touch-action:none; } body.free #stage can
   <section class="step"><div class="txt"><h2>the parts</h2><p>Horse, link, disk, motor, motor cover, base, and the supports hidden inside it.</p><span class="fig">7 parts</span></div></section>
   <section class="step"><div class="txt"><span class="script" aria-hidden="true">your turn</span><h2>try it</h2><p>Turn it around, zoom in, or pull it apart.</p><button class="go" id="go">open 3D view</button></div></section>
 </main>
-<div class="after"><div class="case"><section class="chap"><h2>the real one</h2><div><p>I checked fits, alignment, and assembly order in SolidWorks, then 3D printed the parts and put together a working prototype to test the motion.</p><p>The model above is the same assembly file. Its motion is worked out from the real dimensions.</p></div></section>
-<a class="next" href="../spaghetti-bridge/"><span>next project</span><strong>spaghetti bridge</strong><p>242 g that held 11 kg.</p></a>
+<div class="after"><div class="case"><dl class="nums" style="--tint:#F6E3DC"><div><dt>parts</dt><dd>7</dd></div><div><dt>motor</dt><dd>1</dd></div><div><dt>rocker radius</dt><dd>135<small>mm</small></dd></div><div><dt>crank offset</dt><dd>7.5<small>mm</small></dd></div></dl>
+<section class="chap"><h2>the real one</h2><div><p>I checked fits, alignment, and assembly order in SolidWorks, then 3D printed the parts and put together a working prototype to test the motion.</p><p>The model above is the same assembly file. Its motion is worked out from the real dimensions.</p></div></section>
+<a class="next" href="../tribute-camera/"><span>next project</span><strong>tribute camera</strong><p>There is a number hidden in it.</p></a>
 </div>
-<footer class="foot"><span>© 2026 Iris (Ran) Ren</span><a href="#top">back to top</a></footer>
+<footer class="foot"><nav aria-label="Footer">
+  <div><h3>Projects</h3><a href="../fishing-game/">Fishing game</a><a href="../rocking-horse/">Rocking horse</a><a href="../tribute-camera/">Tribute camera</a><a href="../spaghetti-bridge/">Spaghetti bridge</a></div>
+  <div><h3>About</h3><a href="../#about">About me</a><a href="../#experience">Experience</a><a href="../#skills">Skills</a></div>
+  <div><h3>Contact</h3><a href="mailto:renr@rose-hulman.edu">Email</a><a href="https://www.linkedin.com/in/iris-ren-252304348" target="_blank" rel="noopener">LinkedIn</a></div>
+  <div><h3>Location</h3><p>Terre Haute, Indiana, USA</p><p>Open to relocation</p></div></nav>
+  <div class="end"><span>© 2026 Iris (Ran) Ren.</span><a href="#top">Back to top</a></div></footer>
 </div>
 <p id="hint">drag to turn, pinch or scroll to zoom</p>
 <div id="bar" role="group" aria-label="3D view controls">
   <button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">&minus;</button>
   <button id="apart" aria-pressed="false">apart</button><button id="play" aria-pressed="true">motion</button><button id="done">done</button>
 </div>
+<script>siteLang.start()</script>
 <script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.170.0/examples/jsm/"}}</script>
 <script type="module">
 import * as THREE from "three";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
-import { buildHorse, V } from "../assets/horse.js?v=3";
+import { buildHorse, V } from "../assets/horse.js?v=8";
+import { studio } from "../assets/studio.js?v=8";
 const GREY = new THREE.Color(0xDDDFE4), $ = s => document.querySelector(s);
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const stage = $("#stage"), renderer = new THREE.WebGLRenderer({ antialias: true });
 renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.setClearColor(0xffffff);
-renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 stage.appendChild(renderer.domElement);
 const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(28, 1, 5, 4000);
+const floor = studio(renderer, scene, 230, matchMedia("(hover: none)").matches ? { lights: 4, map: 1024 } : {});
 const { parts, mechanism } = await buildHorse(scene);
 /* ---------- camera shots: target, size of what must fit, angle, lift, part that keeps its colour, exploded ---------- */
 const shots = [
@@ -132,8 +139,8 @@ function frame(ms) {
   for (const n in parts) { const p = parts[n], d = p.userData; d.hot = mix(d.hot, hot && n !== hot ? 1 : 0, reduce ? 1 : 1 - Math.exp(-dt * 8)); p.material.color.copy(d.own).lerp(GREY, d.hot);
     d.see = mix(d.see, ghost && (n === "body" || n === "rockers") ? .16 : 1, reduce ? 1 : 1 - Math.exp(-dt * 8)); const solid = d.see > .985;
     if (p.material.transparent === solid) { p.material.transparent = !solid; p.material.depthWrite = solid; p.material.needsUpdate = true; p.castShadow = solid; }
-    p.material.opacity = solid ? 1 : d.see; p.children[0].material.opacity = solid ? 1 : Math.max(.3, d.see); }
-  renderer.render(scene, cam);
+    p.material.opacity = solid ? 1 : d.see; p.children[0].visible = !solid; p.children[0].material.opacity = solid ? 1 : Math.max(.3, d.see); }
+  floor.material.opacity = .3 * (1 - Math.min(1, now.ex * 2)); renderer.render(scene, cam);
 }
 function setFree(on) {
   free = on; document.body.classList.toggle("free", on); orbit.enabled = on; renderer.domElement.style.touchAction = on ? "none" : "auto";

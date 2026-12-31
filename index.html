@@ -12,55 +12,59 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23ffffff'/%3E%3Ctext x='32' y='48' font-family='Arial Narrow,Arial' font-size='44' text-anchor='middle' fill='%232433E6'%3Ei%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400&family=Space+Mono:wght@400;700&family=Mrs+Saint+Delafield&display=swap">
-<link rel="stylesheet" href="./assets/site.css?v=3">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Architects+Daughter&amp;family=Figtree:wght@400;500;600;700&amp;family=Gabarito:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="./assets/site.css?v=24">
+<script src="./assets/lang.js?v=3"></script>
 <script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.170.0/examples/jsm/"}}</script>
 </head>
 <body id="top" class="home">
-<header class="top"><a class="me" href="./">Iris Ren</a><nav aria-label="Main"><a href="./#about">about</a><a href="./#projects">projects</a><a href="./#contact">contact</a></nav></header>
+<header class="top"><a class="me" href="./">Iris Ren</a><nav aria-label="Main"><a href="./#about">about</a><a href="./#projects">projects</a><a href="./#contact">contact</a><button class="lang" type="button" lang="zh-Hans" aria-label="切换到中文">中文</button></nav></header>
 <main>
-<section class="hero">
+<section class="sheet">
+  <div class="zones" aria-hidden="true"><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i></div>
   <h1>Iris Ren</h1>
   <div class="stack" id="stack">
     <a id="pick" tabindex="-1" aria-hidden="true"></a>
-    <a class="tag" href="rocking-horse/"><b>rocking horse</b></a>
-    <a class="tag" href="spaghetti-bridge/"><b>spaghetti bridge</b></a>
-    <a class="tag" href="fishing-game/"><b>fishing game</b></a>
+    <a class="tag" href="fishing-game/"><i class="ball">1</i><b>fishing game</b><span class="pen">catches its own fish</span></a>
+    <a class="tag" href="rocking-horse/"><i class="ball">2</i><b>rocking horse</b><span class="pen">one motor, one link</span></a>
+    <a class="tag" href="tribute-camera/"><i class="ball">3</i><b>tribute camera</b><span class="pen">spot the 150</span></a>
   </div>
-  <div class="intro"><p>I'm a mechanical engineering student at Rose-Hulman. I design mechanisms in SolidWorks, then print, build, and test them.</p>
-  <p class="want">Looking for a Summer 2027 internship in mechanical design or prototyping.</p></div>
+  <dl class="block"><div><dt>Drawn by</dt><dd>Iris Ren, mechanical engineering student</dd></div><div><dt>School</dt><dd>Rose-Hulman, 2028</dd></div><div><dt>Location</dt><dd>Terre Haute, IN</dd></div><div class="wide open"><dt>Status</dt><dd>Open to a Summer 2027 internship in mechanical design or prototyping</dd></div></dl>
 </section>
 <section class="about" id="about">
-  <h2>about</h2>
-  <div class="bio"><span class="script" aria-hidden="true">hi, I'm Iris</span><p class="big">I like the moment a SolidWorks model turns into a part I can hold, test, and fix.</p>
-  <p>I'm a Certified SOLIDWORKS Professional. I also grade the engineering graphics course at Rose-Hulman and help new international students settle in each August.</p></div>
-  <div class="list"><h3>experience</h3><dl>
+  <div><h2 class="cap">About me</h2>
+  <p class="said">I turn SolidWorks models into <del>perfect</del> <ins>real</ins> parts I can hold, test, and fix.</p>
+  <p class="more">I study mechanical engineering at Rose-Hulman, where I also grade the engineering graphics courses, hence the corrections. Each August I help new international students settle in.</p></div>
+  <div class="rev" id="experience"><h2>Experience</h2><dl>
     <div><dt>Rose-Hulman Ventures</dt><dd>Project intern</dd><dd>2026 to now</dd></div>
+    <div><dt>Engineering graphics</dt><dd>Grader, EM104 then EM304</dd><dd>Fall 2026 to now</dd></div>
     <div><dt>VisionX</dt><dd>System engineer intern</dd><dd>Summer 2026</dd></div>
-    <div><dt>EM104 Graphical Communication</dt><dd>Grader</dd><dd>2026 to now</dd></div>
-    <div><dt>Rose-Hulman</dt><dd>B.S. Mechanical Engineering</dd><dd>May 2028</dd></div></dl></div>
-  <div class="list"><h3>skills</h3><dl>
+    <div><dt>Rose-Hulman</dt><dd>B.S. Mechanical Engineering</dd><dd>Expected May 2028</dd></div></dl></div>
+  <div class="rev sk" id="skills"><h2>Skills</h2><dl>
     <div><dt>Certified</dt><dd>CSWA, CSWP, SOLIDWORKS Surfacing</dd></div>
     <div><dt>Software</dt><dd>SolidWorks, AutoCAD, Blender, MATLAB, Python</dd></div>
     <div><dt>Making</dt><dd>Mechanism design, FDM printing, prototype assembly</dd></div></dl></div>
 </section>
 <section class="work" id="projects">
-  <h2>projects <svg class="mark" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M4 18C70 8 180 6 296 12M22 26C100 18 190 18 262 21"/></svg></h2>
-  <a class="job one" href="rocking-horse/"><div class="pic"><img src="assets/horse-crank.jpg" alt="The crank disk, link, and motor of the rocking horse, with the disk in blue" loading="lazy" width="1600" height="1100"></div>
-    <div class="say"><h3>rocking horse</h3><p>One motor, one disk, one link. Take the 3D model apart and see how it rocks.</p><span class="go">see it move in 3D</span></div></a>
-  <a class="job two" href="spaghetti-bridge/"><div class="pic"><img src="assets/bridge-card.jpg" alt="3D model of the spaghetti arch bridge, with the centre joint in blue" loading="lazy" width="1600" height="1100"></div>
-    <div class="say"><h3>spaghetti bridge</h3><p>242 g of pasta and epoxy that held 11 kg and took second place.</p><span class="go">see how it failed first</span></div></a>
-  <a class="job three" href="fishing-game/"><div class="pic"><img src="assets/fishing-card.jpg" alt="3D model of the fishing game, its arm above a blue fish" loading="lazy" width="1600" height="1100"></div>
-    <div class="say"><h3>fishing game</h3><p>A board that finds a fish and catches it by itself. It kept resetting until I found out why.</p><span class="go">see the fix</span></div></a>
-  <div class="also"><h3>also made</h3>
-    <div><b>LEGO tribute camera</b><p>A SolidWorks model built part by part into a full assembly, customised for Rose-Hulman's 150th anniversary. 2025</p></div>
-    <div><b>Bottle drum</b><p>An instrument made from recycled plastic bottles, tuned by testing shapes, sizes, and layouts. 2025</p></div></div>
+  <h2 class="title">Projects</h2><p class="pen">show your work!</p>
+  <div class="plates">
+    <a class="plate main" href="fishing-game/" style="--c:var(--sky);--t:var(--ink)"><time>June 2026</time><h3>Fishing game</h3><p>It finds a fish and catches it. It kept resetting until I found out why.</p><img src="assets/fishing-plate.jpg?v=3" alt="3D model of the fishing game with its arm over a fish" loading="lazy" width="1300" height="1200"></a>
+    <a class="plate " href="rocking-horse/" style="--c:var(--blue)"><time>February 2026</time><h3>Rocking horse</h3><p>One motor and one link make it rock. Take the 3D model apart yourself.</p><img src="assets/horse-plate.jpg?v=3" alt="3D model of the motorised rocking horse" loading="lazy" width="1400" height="900"></a>
+    <a class="plate " href="tribute-camera/" style="--c:#C3D3FF;--t:var(--ink)"><time>November 2025</time><h3>Tribute camera</h3><p>Modelled for Rose-Hulman's 150th anniversary. Can you spot the 150?</p><img src="assets/camera-plate.jpg" alt="3D model of a film camera whose reels spell 150" loading="lazy" width="1400" height="900"></a>
+    <article class="plate drum" style="--c:var(--navy)"><time>March 2025</time><h3>Bottle drum</h3><p>An instrument made from recycled bottles, tuned by testing shapes, sizes, and layouts.</p><svg viewBox="0 0 400 300" aria-hidden="true"><g fill="#fff" stroke="#0d0d0d" stroke-width="2.5" stroke-linejoin="round"><path id="b" d="M30 290V170c0-26 22-30 22-56V92h26v22c0 26 22 30 22 56v120z"/><path d="M125 290V120c0-30 25-36 25-66V28h30v26c0 30 25 36 25 66v170z"/><path d="M230 290V200c0-22 18-26 18-46v-18h22v18c0 20 18 24 18 46v90z"/><path d="M312 290V150c0-26 20-30 20-56V72h24v22c0 26 20 30 20 56v140z"/></g><g><path d="M31 220h68v69H31z" fill="#EE6A48"/><path d="M126 180h78v109h-78z" fill="#1F4FEB"/><path d="M231 245h56v44h-56z" fill="#F2BC4B"/><path d="M313 200h62v89h-62z" fill="#10205E"/></g></svg></article>
+    <a class="plate small" href="spaghetti-bridge/" style="--c:var(--sky);--t:var(--ink)"><time>July 2023</time><h3>Spaghetti bridge</h3><p>242 grams of pasta. It held 45 times its own weight.</p><img src="assets/bridge-plate.jpg?v=3" alt="3D model of the spaghetti arch bridge" loading="lazy" width="1400" height="900"></a>
+  </div>
 </section>
-<section class="contact" id="contact"><h2>let's build something</h2><a class="mail" href="mailto:renr@rose-hulman.edu">renr@rose-hulman.edu</a><p>Based in Terre Haute, Indiana. Open to relocation.</p></section>
+<section class="contact" id="contact"><h2 class="title">Let's build</h2><a class="mail" href="mailto:renr@rose-hulman.edu">renr@rose-hulman.edu</a></section>
 </main>
-<footer class="foot"><span>© 2026 Iris (Ran) Ren</span><a href="#top">back to top</a></footer>
-<script>addEventListener("scroll", () => document.body.classList.toggle("past", scrollY > innerHeight * .5), { passive: true });</script>
-<script type="module" src="assets/cover.js?v=3"></script>
+<footer class="foot"><nav aria-label="Footer">
+  <div><h3>Projects</h3><a href="./fishing-game/">Fishing game</a><a href="./rocking-horse/">Rocking horse</a><a href="./tribute-camera/">Tribute camera</a><a href="./spaghetti-bridge/">Spaghetti bridge</a></div>
+  <div><h3>About</h3><a href="./#about">About me</a><a href="./#experience">Experience</a><a href="./#skills">Skills</a></div>
+  <div><h3>Contact</h3><a href="mailto:renr@rose-hulman.edu">Email</a><a href="https://www.linkedin.com/in/iris-ren-252304348" target="_blank" rel="noopener">LinkedIn</a></div>
+  <div><h3>Location</h3><p>Terre Haute, Indiana, USA</p><p>Open to relocation</p></div></nav>
+  <div class="end"><span>© 2026 Iris (Ran) Ren.</span><a href="#top">Back to top</a></div></footer>
+<script>siteLang.start()</script>
+<script type="module" src="assets/cover.js?v=21"></script>
 <script>/* if 3D cannot run, show a still picture */ setTimeout(() => { const b = document.querySelector("#stack"); if (!b.classList.contains("live")) { const i = new Image(); i.src = "assets/horse-hero.jpg"; i.alt = ""; const a = document.querySelector("#pick"); a.href = "rocking-horse/"; a.prepend(i); } }, 8000);</script>
 </body>
 </html>
