@@ -13,7 +13,7 @@
 <body id="top">
 <header id="pill">
   <div class="bar"><a class="logo" href="#top">NHA<span lang="zh-Hans">恩浩</span></a>
-    <nav class="links" aria-label="Main"><button id="prodBtn" aria-expanded="false" aria-controls="drop">Products</button><a href="#inside">Inside a machine</a><a href="#shapes">Cookie shapes</a><a href="#line">Custom lines</a><a href="#service">Service</a><a href="#about">About</a></nav>
+    <nav class="links" aria-label="Main"><button id="prodBtn" aria-expanded="false" aria-controls="drop">Products</button><a href="#inside">Inside a machine</a><a href="#shapes">Cookie shapes</a><a href="#cut">Cake cutting</a><a href="#line">Custom lines</a><a href="#service">Service</a><a href="#about">About</a></nav>
     <button id="lang" type="button">中文</button><button class="btn" data-quote>Get a quote<i id="qn"></i></button><button id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button></div>
   <div id="drop"></div>
 </header>
@@ -24,11 +24,13 @@
     <section class="step hero"><div class="txt"><h1>Bakery machinery</h1><p>Depositors, cutters, mixers and complete lines for cookie, cake and bread producers.</p><div class="row"><button class="btn big" data-quote>Get a quote</button><a class="more" href="#products">See all 33 machines</a></div></div></section>
     <section class="step burst"><i class="mark" id="inside"></i><div class="txt"><h2>Taken apart</h2><p>This is the NH-101 cookie depositor. Dough goes in at the top and leaves on the belt.</p><small>Illustrative model. Inner parts are simplified.</small></div></section>
     <section class="step"><div class="txt"><h2>Dough in</h2><p>The hopper feeds two grooved rollers. They pull the dough down evenly across the full width.</p></div></section>
-    <section class="step pick" id="shapes"><div class="hold"><div class="txt"><h2>Pick a shape</h2><p>Choose a nozzle. It slides into the machine, and the next row comes out in that shape.</p><div id="dies" role="group" aria-label="Nozzle"></div><button class="more" id="addShape" type="button">Add this shape to my quote</button><small>Example shapes. Ask us about custom nozzles.</small></div></div></section>
+    <section class="step pick" id="shapes"><div class="hold"><div class="txt"><h2>Pick a shape</h2><p>Choose a nozzle. It slides into the machine, and the next row comes out in that shape.</p><div class="choices" id="dies" role="group" aria-label="Nozzle"></div><button class="more" id="addShape" type="button">Add this shape to my quote</button><small>Example shapes. Ask us about custom nozzles.</small></div></div></section>
     <section class="step"><div class="txt"><h2>One screen</h2><p>The operator starts, stops and adjusts the run from a touch screen beside the belt.</p></div></section>
     <section class="step try"><div id="pad" tabindex="0" role="application" aria-label="Turn the machine with the left and right arrow keys"></div><div class="txt"><h2>Your turn</h2><p>Drag the machine to turn it. Use the slider to pull it apart.</p><label for="apart">Pull apart</label><input id="apart" type="range" min="0" max="100" value="0"></div></section>
   </div>
 </div>
+
+<section id="cut"><div id="cutgl" role="img" aria-label="Animated 3D cake cutter"></div><div class="pick"><div class="txt"><h2>Watch it cut</h2><p>Pick a cut and set the number. The cake opens up to show its layers.</p><div class="choices" id="cuts" role="group" aria-label="Cut"></div><div class="count"><button type="button" id="cutless" aria-label="Fewer">−</button><output id="cutn" aria-live="polite"></output><button type="button" id="cutmore" aria-label="More">+</button></div><button class="more" id="addCut" type="button">Add this cut to my quote</button><small>Illustrative model. We confirm the right cutter for your cake.</small></div></div></section>
 
 <section id="products" class="band"><div class="head rise"><h2>33 machines</h2><p>Pick a category, then open a machine to add it to your quote.</p></div><div id="tabs" role="group" aria-label="Category"></div><ul id="grid"></ul></section>
 
