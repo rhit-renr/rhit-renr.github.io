@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NHA Bakery Machinery</title>
+<meta name="description" content="Depositors, cutters, mixers and complete lines for cookie, cake and bread producers.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23fcd24c'/%3E%3Cpath d='M16 14h9l14 22V14h9v36h-9L25 28v22h-9z' fill='%23373934'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<header id="pill">
+  <div class="bar"><a class="logo" href="#top">NHA<span lang="zh-Hans">恩浩</span></a>
+    <nav class="links" aria-label="Main"><button id="prodBtn" aria-expanded="false" aria-controls="drop">Products</button><a href="#inside">Inside a machine</a><a href="#line">Custom lines</a><a href="#service">Service</a><a href="#about">About</a></nav>
+    <button id="lang" type="button">中文</button><button class="btn" data-quote>Get a quote<i id="qn"></i></button><button id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button></div>
+  <div id="drop"></div>
+</header>
+<main>
+<div id="story">
+  <div id="stage"><canvas id="word" aria-hidden="true"></canvas><div id="gl" role="img" aria-label="Animated 3D model of an NHA cookie depositor"></div><img class="still" src="img/01.png" alt="NH-101 Cookie Depositor"><svg id="leads" aria-hidden="true"></svg><div id="labels"></div></div>
+  <div id="steps">
+    <section class="step hero"><div class="txt"><h1>Bakery machinery</h1><p>Depositors, cutters, mixers and complete lines for cookie, cake and bread producers.</p><div class="row"><button class="btn big" data-quote>Get a quote</button><a class="more" href="#products">See all 33 machines</a></div></div></section>
+    <section class="step burst"><i class="mark" id="inside"></i><div class="txt"><h2>Taken apart</h2><p>This is the NH-101 cookie depositor. Dough goes in at the top and leaves on the belt.</p><small>Illustrative model. Inner parts are simplified.</small></div></section>
+    <section class="step"><div class="txt"><h2>Dough in</h2><p>The hopper feeds two grooved rollers. They pull the dough down evenly across the full width.</p></div></section>
+    <section class="step"><div class="txt"><h2>Cookies out</h2><p>The nozzles press out a row, the belt moves one step, and the next row lands behind it.</p></div></section>
+    <section class="step"><div class="txt"><h2>One screen</h2><p>The operator starts, stops and adjusts the run from a touch screen beside the belt.</p></div></section>
+    <section class="step try"><div id="pad" tabindex="0" role="application" aria-label="Turn the machine with the left and right arrow keys"></div><div class="txt"><h2>Your turn</h2><p>Drag the machine to turn it. Use the slider to pull it apart.</p><label for="apart">Pull apart</label><input id="apart" type="range" min="0" max="100" value="0"></div></section>
+  </div>
+</div>
+
+<section id="products" class="band"><div class="head rise"><h2>33 machines</h2><p>Pick a category, then open a machine to add it to your quote.</p></div><div id="tabs" role="group" aria-label="Category"></div><ul id="grid"></ul></section>
+
+<section id="line"><div class="pin">
+  <div class="head"><h2>Built into one line</h2><p>We customize the production line around your product, your floor plan and the oven you already have. Here is a layer cake.</p></div>
+  <div class="floor"><div id="track"></div><svg id="cake" viewBox="0 0 200 110" aria-hidden="true">
+    <g class="on"><path d="M40 52h120l-14 44a10 10 0 0 1-9 6H63a10 10 0 0 1-9-6z" fill="#c9cdd0"/><ellipse cx="100" cy="52" rx="60" ry="13" fill="#e8ebed"/><ellipse cx="100" cy="53" rx="51" ry="9" fill="#f3d596"/></g>
+    <g><path d="M34 78h132v18a6 6 0 0 1-6 6H40a6 6 0 0 1-6-6z" fill="#aeb4b8"/><path d="M42 72h116v10H42z" fill="#f3d596"/></g>
+    <g><path d="M34 82h132v14a6 6 0 0 1-6 6H40a6 6 0 0 1-6-6z" fill="#aeb4b8"/><path d="M42 84V66c0-10 26-14 58-14s58 4 58 14v18z" fill="#c98535"/><path d="M42 67c0-11 26-15 58-15s58 4 58 15c-20-6-96-6-116 0z" fill="#b9762c"/></g>
+    <g><rect x="42" y="84" width="116" height="18" rx="4" fill="#c98535"/><rect x="40" y="74" width="120" height="11" rx="5" fill="#ffe3ae"/><rect x="42" y="57" width="116" height="18" rx="4" fill="#c98535"/><rect x="40" y="46" width="120" height="12" rx="6" fill="#ffe3ae"/></g>
+    <g><rect x="42" y="84" width="116" height="18" rx="4" fill="#c98535"/><rect x="40" y="74" width="120" height="11" rx="5" fill="#ffe3ae"/><rect x="42" y="57" width="116" height="18" rx="4" fill="#c98535"/><rect x="40" y="46" width="120" height="12" rx="6" fill="#ffe3ae"/><g fill="#ffe3ae"><path d="M48 47q2-18 12-22 10 4 12 22zM76 47q2-18 12-22 10 4 12 22zM104 47q2-18 12-22 10 4 12 22zM130 47q2-18 12-22 10 4 12 22z"/></g><g fill="#c8432f"><circle cx="60" cy="22" r="6"/><circle cx="88" cy="22" r="6"/><circle cx="116" cy="22" r="6"/><circle cx="142" cy="22" r="6"/></g></g>
+    <g><g id="sl"><rect x="20" y="84" width="34" height="18" rx="3" fill="#c98535"/><rect x="19" y="74" width="36" height="11" rx="4" fill="#ffe3ae"/><rect x="20" y="57" width="34" height="18" rx="3" fill="#c98535"/><rect x="19" y="46" width="36" height="12" rx="5" fill="#ffe3ae"/><path d="M25 47q2-18 12-22 10 4 12 22z" fill="#ffe3ae"/><circle cx="37" cy="22" r="6" fill="#c8432f"/></g><use href="#sl" x="42"/><use href="#sl" x="84"/><use href="#sl" x="126"/></g>
+  </svg><div id="belt"></div></div>
+  <div class="meter"><i id="fill"></i></div>
+</div></section>
+
+<section id="service" class="band"><div class="head rise"><h2>From floor plan to first batch</h2><p>One team follows the project from the first drawing to daily production.</p></div>
+  <div class="route"><svg viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><path class="bed" d="M0 60H240C272 60 268 10 300 10H560C600 10 590 110 630 110H880C915 110 905 40 940 40H1200"/><path id="route" d="M0 60H240C272 60 268 10 300 10H560C600 10 590 110 630 110H880C915 110 905 40 940 40H1200"/></svg>
+  <ol><li><h3>Plan</h3><p>Tell us your product, output and space. We match machines and draw the layout.</p></li><li><h3>Build</h3><p>Width, heads and cutting method are configured for your line.</p></li><li><h3>Start up</h3><p>The equipment is installed, tested and handed over to your operators.</p></li><li><h3>Support</h3><p>Technical help, spare parts and warranty terms are agreed in your quote.</p></li></ol></div></section>
+
+<section id="about"><div class="inner"><h2>NHA builds precision bakery machinery for producers who value consistency, reliability and clean production.</h2>
+  <ul class="facts"><li>Industry-grade engineering</li><li>High-throughput output</li><li>Precision portioning</li><li>Food-safe materials</li><li>Custom configuration</li><li>Turnkey production lines</li><li>Reliable warranty</li><li>Global technical support</li></ul></div></section>
+
+<section id="contact"><h2>What do you bake?</h2><p>Send your product, your target output and a rough floor plan. We'll suggest the machines.</p><button class="btn big" data-quote>Get a quote</button></section>
+</main>
+<footer><div><b>NHA <span lang="zh-Hans">恩浩</span></b><p>Bakery machinery</p></div><nav aria-label="Products"><a href="#products" data-go="cookie">Cookie</a><a href="#products" data-go="cake">Cake</a><a href="#products" data-go="cutting">Cutting</a><a href="#products" data-go="bread">Bread</a><a href="#products" data-go="mixing">Mixing</a><a href="#products" data-go="accessories">Accessories</a></nav><nav aria-label="Site"><a href="#inside">Inside a machine</a><a href="#line">Custom lines</a><a href="#service">Service</a><a href="#about">About</a></nav><a href="#top">Back to top</a></footer>
+
+<dialog id="view" aria-labelledby="vname"><button class="x" data-close aria-label="Close">Close</button><div id="vimg"></div><div class="vt"><span class="id" id="vid"></span><h2 id="vname"></h2><p id="vopt"></p><button class="btn big" id="vadd">Add to quote</button></div></dialog>
+<dialog id="quote" aria-labelledby="qh"><button class="x" data-close aria-label="Close">Close</button><h2 id="qh">Your quote request</h2><ul id="picked"></ul><form id="qform"><label for="f1">Name<input id="f1" name="name" autocomplete="name" required></label><label for="f2">Company<input id="f2" name="company" autocomplete="organization"></label><label for="f3">Country<input id="f3" name="country" autocomplete="country-name"></label><label for="f4">What do you make?<input id="f4" name="make" placeholder="Butter cookies, 500 kg a day"></label><label for="f5" class="full">Anything else<textarea id="f5" name="notes" rows="3"></textarea></label><div class="full row"><button class="btn big" type="submit">Copy request</button><button class="btn big line" type="button" id="mail" hidden>Open in email</button><span id="done" role="status"></span></div></form></dialog>
+<script src="app.js" defer></script>
+</body>
+</html>
